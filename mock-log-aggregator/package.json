@@ -1,0 +1,12 @@
+{
+    "name": "mock-log-aggregator",
+    "version": "1.0.0",
+    "description": "Mock Log Aggregator",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "express": "^4.18.2"
+    }
+}
